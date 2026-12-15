@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brillo Garage | Asistente UX</title>
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/assistant.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="brand"><span class="mark">✦</span><div><strong>Brillo Garage</strong><small>Asistente virtual · Taller UX</small></div></div><a href="#evidencias">Documentación</a></header>
+<main>
+<section class="intro"><p class="eyebrow">TRAYECTO 2 · SEMANA 1 · EXPERIENCIA DE USUARIO CON IA</p><h1>Una atención clara desde la primera pregunta.</h1><p>Explora nuestra maqueta interactiva: consulta los servicios, comprueba sus fuentes y observa cómo reconoce sus límites.</p></section>
+<div class="columns">
+<section class="chat" aria-labelledby="chat-title">
+<div class="chat-heading"><span class="mark">✦</span><div><h2 id="chat-title">Asistente Brillo</h2><small>Simulación de conversación · No es una IA conectada</small></div><span class="pill">DEMO</span></div>
+<div class="limits" role="note"><strong>ⓘ Límites del asistente</strong><p>Solo respondo con la información del catálogo de demostración. No puedo confirmar precios, horarios, disponibilidad ni reservas. Si no sé algo, lo indicaré y ofreceré atención humana.</p></div>
+<div class="statebar"><span class="state" id="state">Estado: vacío</span><button type="button" class="linkbutton" id="restart">Reiniciar chat</button></div>
+<div class="messages" id="messages" role="log" aria-live="polite"><div class="welcome" id="welcome"><span>✦</span><h3>¡Hola! Soy Brillo.</h3><p>¿Qué te gustaría saber sobre nuestros servicios?</p></div></div>
+<div class="suggestions"><button type="button" data-question="¿Qué servicios ofrecen?">Ver servicios</button><button type="button" data-question="¿Cuánto cuesta un lavado?">Consultar precios</button><button type="button" data-question="¿Qué sabes de astronomía?">Probar límite</button></div>
+<form id="question-form"><label class="sr" for="question">Tu pregunta</label><input id="question" maxlength="220" required placeholder="Escribe tu pregunta..."><button type="submit" id="send">Enviar ↗</button></form>
+<div class="contact"><div><strong>¿Necesitas ayuda?</strong><p>Si la respuesta no es suficiente, consulta con una persona.</p></div><button type="button" id="advisor">Hablar con un asesor</button></div>
+</section>
+<aside id="evidencias">
+<section class="sidecard"><p class="eyebrow">FLUJO UX</p><h2>Estados de la experiencia</h2><ol><li><strong>Vacío:</strong> bienvenida y ejemplos.</li><li><strong>Cargando:</strong> indicador «Pensando…».</li><li><strong>Respuesta:</strong> información con fuente enlazada.</li><li><strong>Error:</strong> aviso honesto y salida a asesor.</li></ol></section>
+<section class="sidecard"><p class="eyebrow">VERIFICACIÓN</p><h2>Fuente de información</h2><p>Las respuestas válidas enlazan al catálogo de ejemplo incluido en el repositorio.</p><a href="fuentes/servicios.md" target="_blank" rel="noopener">Ver catálogo de demostración ↗</a></section>
+<section class="sidecard"><p class="eyebrow">ENTREGA</p><h2>Evidencias</h2><a href="evidencias/flujo-interaccion.md" target="_blank" rel="noopener">Flujo de interacción ↗</a><a href="evidencias/pruebas-y-correcciones.md" target="_blank" rel="noopener">Pruebas y correcciones ↗</a></section>
+</aside>
+</div></main>
+<footer>Brillo Garage · Maqueta académica · Ninguna reserva ni contacto se realiza realmente.</footer>
+</body></html>
